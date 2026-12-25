@@ -1,6 +1,6 @@
 # python-mastery-journey
 
-## HOW TO LEARN ANY CONCEPT OF PYTHON
+## HOW TO LEARN OR PRACTICE ANY CONCEPT OF PYTHON
 
 ### Tera method
 
@@ -31,7 +31,7 @@ VS Code mein khud type.
 
 Copy-paste nahi.
 
-Ye especially tere liye important hai kyunki tu touch typing bhi improve kar raha hai.
+
 
 #### PHASE 3 — RUN
 
